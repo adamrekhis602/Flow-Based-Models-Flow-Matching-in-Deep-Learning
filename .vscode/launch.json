@@ -1,0 +1,45 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Train (MLP, 500 epochs)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/train.py",
+      "args": ["--epochs", "500", "--model", "mlp"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Train (ResNet, 500 epochs)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/train.py",
+      "args": ["--epochs", "500", "--model", "resnet"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Generate Samples (Euler)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/inference.py",
+      "args": ["--checkpoint", "results/model_final.pth", "--steps", "50"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Generate Samples (RK4)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/inference.py",
+      "args": ["--checkpoint", "results/model_final.pth", "--steps", "50", "--solver", "rk4"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Evaluate + FID",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/evaluate.py",
+      "args": ["--checkpoint", "results/model_final.pth"],
+      "console": "integratedTerminal"
+    }
+  ]
+}

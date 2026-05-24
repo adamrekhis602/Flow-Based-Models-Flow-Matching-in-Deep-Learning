@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Data (too large for git)
+data/
+
+# Results (add selectively)
+results/fid_fake/
+results/checkpoint_*.pth
+
+# Keep final model and sample images
+!results/model_final.pth
+!results/samples/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/settings.json
